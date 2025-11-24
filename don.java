@@ -18,8 +18,6 @@ public class don {
         this.date_don = uneDate_don;
         this.idBenevole = unIdBenevole;
         this.date_enregistrement = uneDate_enregistrement;
-        
-        
-        
+
     }
 }
